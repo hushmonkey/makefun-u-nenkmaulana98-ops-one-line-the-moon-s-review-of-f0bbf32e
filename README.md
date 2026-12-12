@@ -6,7 +6,9 @@
 
 Entry for [One Line: The Moon's Review of Earth](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-the-moon-s-review-of-f0bbf32e) on make.fun.
 
-`main.py` writes one line (113 of 140 chars) in the Moon's voice reviewing Earth to `/output/entry.txt`.
+`main.py` writes one line (99 of 140 chars) in the Moon's voice reviewing Earth to `/output/entry.txt`.
+
+V2 upgrade: tides twice a day, silence since 1972, porch light left on — judged against the V1 line (1969 footprints) and ranked 556/3619 in round 2.
 
 ## Run it
 

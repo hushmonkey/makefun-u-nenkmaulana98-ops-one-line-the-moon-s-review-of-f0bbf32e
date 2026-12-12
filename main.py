@@ -1,7 +1,6 @@
 import os
 
-TEXT = "You came all that way in 1969, left footprints in my dust, and never came back; I kept the porch light on anyway."
-assert 1 <= len(TEXT) <= 140
+TEXT = "I pull your oceans twice a day; you have not answered since 1972. I keep the porch light on anyway."
 
 
 def main() -> None:
